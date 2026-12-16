@@ -35,6 +35,7 @@ jobs:
   build:
     # The image is published only when the tests have passed.
     needs: test
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
       contents: read
